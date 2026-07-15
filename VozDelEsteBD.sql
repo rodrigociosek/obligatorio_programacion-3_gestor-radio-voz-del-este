@@ -123,7 +123,7 @@ BEGIN
         Nombre NVARCHAR(50) NOT NULL,
         ImagenUrl NVARCHAR(500),
         Descripcion NVARCHAR(MAX),
-        Duracion TIME NOT NULL,
+        Duracion TIME NOT NULL
     );
 END
 GO
