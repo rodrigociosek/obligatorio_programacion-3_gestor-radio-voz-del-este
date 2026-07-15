@@ -1,0 +1,13 @@
+CLAUDE.md
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# NuGet packages (restaurables via packages.config)
+VozDelEste/packages/
