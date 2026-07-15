@@ -214,7 +214,6 @@ namespace WebApplication.Controllers
          return RedirectToAction("Index");
       }
 
-      [TienePermiso("Gestion Roles")]
       protected override void Dispose(bool disposing)
       {
          if (disposing)

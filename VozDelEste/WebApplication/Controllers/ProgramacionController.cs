@@ -138,7 +138,6 @@ namespace WebApplication.Controllers
          return RedirectToAction("Index");
       }
 
-      [TienePermiso("Gestion Programacion")]
       protected override void Dispose(bool disposing)
       {
          if (disposing)

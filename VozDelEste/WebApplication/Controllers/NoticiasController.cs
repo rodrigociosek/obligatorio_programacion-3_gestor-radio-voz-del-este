@@ -192,7 +192,6 @@ namespace WebApplication.Controllers
          return RedirectToAction("Index");
       }
 
-      [TienePermiso("Gestion Noticias")]
       protected override void Dispose(bool disposing)
       {
          if (disposing)

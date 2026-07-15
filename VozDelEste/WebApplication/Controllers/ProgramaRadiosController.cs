@@ -249,7 +249,6 @@ namespace WebApplication.Controllers
       }
 
 
-      [TienePermiso("Gestion Programas")]
       protected override void Dispose(bool disposing)
       {
          if (disposing)
